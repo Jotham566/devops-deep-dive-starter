@@ -1,5 +1,6 @@
-# Lab 1 (Python track): containerise the sentiment model service
+# Assignment 1 (Python track): containerise the sentiment model service
 # Save your finished file as services/sentiment-model/Dockerfile
+# Instructions are explained in this folder's README
 
 # TODO 1: start from a pinned Python base image (hint: python:3.12-slim)
 

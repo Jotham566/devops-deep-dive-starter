@@ -1,0 +1,22 @@
+# Assignment 3: run both services with Docker Compose
+# Copy this file to the root of the repo, fill in the TODOs, then run: make up
+
+services:
+  sentiment-model:
+    # TODO 1: build from ./services/sentiment-model
+    # TODO 2: map port 8000 on your machine to 8000 in the container
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      retries: 10
+
+  api-gateway:
+    # TODO 3: build from ./services/api-gateway
+    # TODO 4: map port 3000 on your machine to 3000 in the container
+    environment:
+      # TODO 5: set MODEL_URL to the model's address on the Compose network
+      #         Hint: a service's name works as its hostname
+      MODEL_URL:
+    depends_on:
+      sentiment-model:
+        condition: service_healthy
