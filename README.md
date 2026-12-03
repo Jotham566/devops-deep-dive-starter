@@ -21,7 +21,7 @@ flowchart LR
 │   └── api-gateway/             # JavaScript: Express API gateway
 │       ├── src/
 │       └── test/
-├── take-home/                 # Optional take-home practice, numbered in order, each with its own README
+├── take-home/                   # Optional take-home practice, numbered in order, each with its own README
 │   ├── 01-containerise-a-service/
 │   ├── 02-break-the-build/
 │   ├── 03-run-both-with-compose/
