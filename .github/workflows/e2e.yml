@@ -1,0 +1,35 @@
+name: E2E (dry run only)
+
+on:
+  pull_request:
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start both services
+        run: docker compose up -d --build
+      - name: Wait for the gateway
+        run: |
+          for i in $(seq 1 30); do
+            curl -sf localhost:3000/health && exit 0
+            sleep 2
+          done
+          docker compose logs
+          exit 1
+      - name: Call the model through the gateway
+        run: |
+          out=$(curl -sf -X POST localhost:3000/api/sentiment -H "Content-Type: application/json" -d '{"text": "The rider was rude and late"}')
+          echo "$out"
+          echo "$out" | grep -q '"label":"negative"'
+      - name: Call the model directly
+        run: |
+          out=$(curl -sf -X POST localhost:8000/predict -H "Content-Type: application/json" -d '{"text": "Great service and fast delivery"}')
+          echo "$out"
+          echo "$out" | grep -q '"label":"positive"'
+      - name: Price endpoint
+        run: curl -sf "localhost:3000/api/price?amount=15000" | grep -q 'UGX 15,000'
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs

@@ -1,0 +1,21 @@
+# Copy this file to the root of the repo, then run: docker compose up --build
+services:
+  sentiment-model:
+    build: ./services/sentiment-model
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      retries: 10
+
+  api-gateway:
+    build: ./services/api-gateway
+    ports:
+      - "3000:3000"
+    environment:
+      # Inside the compose network, a service's name is its hostname
+      MODEL_URL: http://sentiment-model:8000
+    depends_on:
+      sentiment-model:
+        condition: service_healthy
