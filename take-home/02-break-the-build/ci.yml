@@ -1,4 +1,4 @@
-# Assignment 2: your first CI pipeline
+# Take-home 2: your first CI pipeline
 # Save your finished file as .github/workflows/ci.yml (at the root of the repo)
 
 name: CI

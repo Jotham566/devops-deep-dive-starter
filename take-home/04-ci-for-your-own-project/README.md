@@ -1,11 +1,10 @@
-# Assignment 4: add CI to your own project
+# Take-home 4: add CI to your own project
 
 **Time:** about 1 hour
-**Hand in:** a link to a green Actions run in your own project (your Turing project, your Refactory apprenticeship project, or a portfolio project)
 
 ## What you'll learn
 
-How to take what you did in assignment 2 and apply it to real code that you'll keep working on. This is the part that sticks.
+How to take what you did in take-home 2 and apply it to real code that you'll keep working on. This is the part that sticks.
 
 ## Steps
 
@@ -22,7 +21,7 @@ No tests yet? Write one. Even a single test that calls your main function and ch
 
 ### 2. Add the workflow
 
-Create `.github/workflows/ci.yml` in your project. Start from your assignment 2 workflow and change:
+Create `.github/workflows/ci.yml` in your project. Start from your take-home 2 workflow and change:
 
 - `working-directory` to wherever your code lives
 - the install command, if your project uses something else (for example `pip install -r requirements.txt`, or `npm ci`)
@@ -43,5 +42,5 @@ In your repo, go to **Settings**, then **Branches**, then add a rule for `main`:
 
 ## Going further
 
-- Add a Dockerfile to your project, like in assignment 1, and a job that builds it.
+- Add a Dockerfile to your project, like in take-home 1, and a job that builds it.
 - Add [Dependabot](../../solutions/.github/dependabot.yml) to get pull requests when your dependencies need updating.

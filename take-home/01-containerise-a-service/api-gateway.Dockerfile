@@ -1,4 +1,4 @@
-# Assignment 1 (JavaScript track): containerise the API gateway
+# Take-home 1 (JavaScript track): containerise the API gateway
 # Save your finished file as services/api-gateway/Dockerfile
 
 # TODO 1: start from a pinned Node base image (hint: node:22-alpine)

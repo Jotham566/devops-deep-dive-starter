@@ -1,6 +1,6 @@
 # Containers, CI/CD and GitHub Actions: starter repo
 
-Starter code and take-home assignments for the deep dive session. Two small services work together: an API gateway that forwards requests to a sentiment model.
+Starter code and optional take-home practice for the deep dive session. Two small services work together: an API gateway that forwards requests to a sentiment model.
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,7 @@ flowchart LR
 │   └── api-gateway/             # JavaScript: Express API gateway
 │       ├── src/
 │       └── test/
-├── assignments/                 # Take-home assignments, numbered in order, each with its own README
+├── take-home/                 # Optional take-home practice, numbered in order, each with its own README
 │   ├── 01-containerise-a-service/
 │   ├── 02-break-the-build/
 │   ├── 03-run-both-with-compose/
@@ -48,16 +48,16 @@ The codespace takes a few minutes the first time and installs everything for you
 make train test
 ```
 
-## Take-home assignments
+## Optional take-home practice
 
-Start with the [assignments README](assignments/), then do them in order:
+Start with the [take-homes README](take-home/), then do them in order:
 
-| # | Assignment | Time |
+| # | Take-home | Time |
 |---|---|---|
-| 1 | [Containerise a service](assignments/01-containerise-a-service/) | about 45 min |
-| 2 | [Break the build](assignments/02-break-the-build/) | about 45 min |
-| 3 | [Run both services with Compose](assignments/03-run-both-with-compose/) | about 30 min |
-| 4 | [Add CI to your own project](assignments/04-ci-for-your-own-project/) | about 1 hour |
+| 1 | [Containerise a service](take-home/01-containerise-a-service/) | about 45 min |
+| 2 | [Break the build](take-home/02-break-the-build/) | about 45 min |
+| 3 | [Run both services with Compose](take-home/03-run-both-with-compose/) | about 30 min |
+| 4 | [Add CI to your own project](take-home/04-ci-for-your-own-project/) | about 1 hour |
 
 Pick the track that matches what you use day to day: Python (`sentiment-model`) or JavaScript (`api-gateway`).
 
@@ -66,7 +66,7 @@ Pick the track that matches what you use day to day: Python (`sentiment-model`) 
 | File | What it shows |
 |---|---|
 | `solutions/services/*/Dockerfile` | Layer caching, pinned base images and a non-root user |
-| `solutions/compose.yaml` | Both services running together (assignment 3) |
+| `solutions/compose.yaml` | Both services running together (take-home 3) |
 | `solutions/.github/workflows/ci.yml` | Lint and test both services, then build and scan the images |
 | `solutions/.github/workflows/publish.yml` | Publish versioned images to GitHub Container Registry on every merge to `main` |
 | `solutions/.github/dependabot.yml` | Weekly dependency update pull requests |

@@ -1,7 +1,6 @@
-# Assignment 1: containerise a service
+# Take-home 1: containerise a service
 
 **Time:** about 45 minutes
-**Hand in:** a link to the commit that adds your Dockerfile
 
 ## What you'll learn
 
@@ -100,8 +99,6 @@ git add services
 git commit -m "Add Dockerfile"
 git push
 ```
-
-Hand in the link to that commit.
 
 ## Check your work
 

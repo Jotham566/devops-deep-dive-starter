@@ -1,8 +1,7 @@
-# Assignment 3: run both services with Compose
+# Take-home 3: run both services with Compose
 
 **Time:** about 30 minutes
-**Hand in:** a link to the commit that adds your `compose.yaml`
-**Needs:** Dockerfiles for both services. Do assignment 1 on both tracks first, or copy the Dockerfile you didn't write from [`solutions/services/`](../../solutions/services/).
+**Needs:** Dockerfiles for both services. Do take-home 1 on both tracks first, or copy the Dockerfile you didn't write from [`solutions/services/`](../../solutions/services/).
 
 ## What you'll learn
 
@@ -35,7 +34,7 @@ You call the gateway. The gateway forwards your text to the model, using the add
 Copy [compose.yaml](compose.yaml) from this folder to the **root** of your repo, then fill in the TODOs.
 
 ```bash
-cp assignments/03-run-both-with-compose/compose.yaml compose.yaml
+cp take-home/03-run-both-with-compose/compose.yaml compose.yaml
 ```
 
 ### 2. Start both services

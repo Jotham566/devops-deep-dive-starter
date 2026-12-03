@@ -1,7 +1,6 @@
-# Assignment 2: break the build
+# Take-home 2: break the build
 
 **Time:** about 45 minutes
-**Hand in:** a link to a pull request whose check went red, then green
 
 ## What you'll learn
 
@@ -29,7 +28,7 @@ Copy [ci.yml](ci.yml) to `.github/workflows/ci.yml` at the **root** of your repo
 
 ```bash
 mkdir -p .github/workflows
-cp assignments/02-break-the-build/ci.yml .github/workflows/ci.yml
+cp take-home/02-break-the-build/ci.yml .github/workflows/ci.yml
 ```
 
 Then fill in the TODOs for your track.
@@ -78,8 +77,6 @@ The check on your pull request will fail. Click **Details** and find:
 ### 5. Fix it and merge
 
 Undo your change, commit and push to the same branch. The check runs again and goes green. Then merge the pull request.
-
-Hand in the link to the pull request. It shows both the red and the green runs.
 
 ## Check your work
 

@@ -1,4 +1,4 @@
-# Assignment 3: run both services with Docker Compose
+# Take-home 3: run both services with Docker Compose
 # Copy this file to the root of the repo, fill in the TODOs, then run: make up
 
 services:

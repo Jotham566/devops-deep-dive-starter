@@ -1,4 +1,4 @@
-# Assignment 1 (Python track): containerise the sentiment model service
+# Take-home 1 (Python track): containerise the sentiment model service
 # Save your finished file as services/sentiment-model/Dockerfile
 # Instructions are explained in this folder's README
 
