@@ -1,0 +1,34 @@
+name: Publish images
+
+# Continuous delivery: every merge to main publishes versioned images to
+# GitHub Container Registry. Deploying them is a separate step.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        service: [sentiment-model, api-gateway]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Registry names must be lowercase
+        run: echo "OWNER=${GITHUB_REPOSITORY_OWNER,,}" >> "$GITHUB_ENV"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: ./services/${{ matrix.service }}
+          push: true
+          tags: |
+            ghcr.io/${{ env.OWNER }}/${{ matrix.service }}:${{ github.sha }}
+            ghcr.io/${{ env.OWNER }}/${{ matrix.service }}:latest

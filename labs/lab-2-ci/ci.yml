@@ -1,0 +1,24 @@
+# Lab 2: your first CI pipeline
+# Save your finished file as .github/workflows/ci.yml (at the root of the repo)
+
+name: CI
+
+# TODO 1: run on every pull request, and on pushes to main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # TODO 2: check out the code (actions/checkout@v4)
+
+      # TODO 3: set up your language
+      #   Python track: actions/setup-python@v5 with python-version "3.12"
+      #   JavaScript track: actions/setup-node@v4 with node-version "22"
+
+      # TODO 4: install dependencies
+      #   Python: pip install -r services/sentiment-model/requirements-dev.txt
+      #   JavaScript: npm ci (working-directory: services/api-gateway)
+
+      # TODO 5: lint, then test
+      #   Python: ruff check ., then pytest (working-directory: services/sentiment-model)
+      #   JavaScript: npm run lint, then npm test (working-directory: services/api-gateway)
