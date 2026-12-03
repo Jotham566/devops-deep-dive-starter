@@ -6,3 +6,4 @@ __pycache__/
 node_modules/
 services/sentiment-model/models/*.joblib
 .env
+.DS_Store

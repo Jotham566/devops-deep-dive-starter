@@ -52,8 +52,8 @@ make train test
 | Exercise | Where | Time |
 |---|---|---|
 | Warm-up: spot the bugs | [labs/warm-up-spot-the-bug](labs/warm-up-spot-the-bug/) | 3 min |
-| Lab 1: containerise a service | [labs/lab-1-containerise](labs/lab-1-containerise/) | 25 min |
-| Lab 2: break the build | [labs/lab-2-ci](labs/lab-2-ci/) | 30 min |
+| Lab 1: containerise a service | [labs/lab-1-containerise](labs/lab-1-containerise/) | 35 min |
+| Lab 2: break the build | [labs/lab-2-ci](labs/lab-2-ci/) | 35 min |
 
 Pick the track that matches what you use day to day: Python (`sentiment-model`) or JavaScript (`api-gateway`).
 
@@ -62,7 +62,7 @@ Pick the track that matches what you use day to day: Python (`sentiment-model`) 
 | File | What it shows |
 |---|---|
 | `solutions/services/*/Dockerfile` | Layer caching, pinned base images and a non-root user |
-| `solutions/compose.yaml` | Both services running together. Copy it to the repo root, then `make up` |
+| `solutions/compose.yaml` | Homework: both services running together. Copy it to the repo root, then `make up` |
 | `solutions/.github/workflows/ci.yml` | Lint and test both services, then build and scan the images |
 | `solutions/.github/workflows/publish.yml` | Publish versioned images to GitHub Container Registry on every merge to `main` |
 | `solutions/.github/dependabot.yml` | Weekly dependency update pull requests |

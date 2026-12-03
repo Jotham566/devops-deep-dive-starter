@@ -1,4 +1,4 @@
-# Lab 2: break the build (30 minutes, pairs)
+# Lab 2: break the build (35 minutes, pairs)
 
 1. Copy [ci.yml](ci.yml) to `.github/workflows/ci.yml` at the root of the repo, and fill in the TODOs for your track.
 2. Commit and push to `main`. Open the **Actions** tab and watch it go green.

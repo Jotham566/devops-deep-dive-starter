@@ -1,4 +1,4 @@
-# Lab 1: containerise a service (25 minutes, pairs)
+# Lab 1: containerise a service (35 minutes, pairs)
 
 1. Open the skeleton for your track and fill in the TODOs:
    - Python: [sentiment-model.Dockerfile](sentiment-model.Dockerfile), saved as `services/sentiment-model/Dockerfile`
